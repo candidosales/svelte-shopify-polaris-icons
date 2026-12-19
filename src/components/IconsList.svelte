@@ -53,8 +53,10 @@
 		Import the icon from <a
 			class="underline underline-offset-4 after:content-['_↗']"
 			href="https://github.com/candidosales/svelte-shopify-polaris-icons"
-			target="_blank">svelte-shopify-polaris-icons</a
-		>:
+			target="_blank"
+		>
+			svelte-shopify-polaris-icons
+		</a>:
 	</p>
 	<div class="flex w-full">
 		<pre class="w-full">{templateImport}</pre>

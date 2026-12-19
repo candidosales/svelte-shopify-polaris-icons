@@ -18,8 +18,9 @@
 	{role}
 	aria-label={ariaLabel}
 	viewBox="0 0 20 20"
-	><path
+>
+	<path
 		fill-rule="evenodd"
 		d="M6 10a.75.75 0 0 1 .75-.75h6.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1-.75-.75Z"
-	/></svg
->
+	/>
+</svg>
