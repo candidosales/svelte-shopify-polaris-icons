@@ -20,8 +20,8 @@
 		"test:unit": "vp test",
 		"lint": "vp fmt --check && vp lint",
 		"format": "vp fmt",
-		"add-exports": "node ./scripts/add-exports-to-package-json.js",
-		"package:publish": "vp run consumer-check && npm publish && git tag v$npm_package_version && git push origin v$npm_package_version",
+		"add-exports": "bun ./scripts/add-exports-to-package-json.js",
+		"package:publish": "vp run consumer-check && bun publish && git tag v$npm_package_version && git push origin v$npm_package_version",
 		"prepare": "vp config",
 		"consumer-check": "bash scripts/consumer-check.sh"
 	},
@@ -2377,5 +2377,6 @@
 	"license": "MIT",
 	"overrides": {
 		"vite": "npm:@voidzero-dev/vite-plus-core@1.5.1"
-	}
+	},
+	"packageManager": "bun@1.5.0"
 }
