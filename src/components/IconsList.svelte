@@ -50,7 +50,8 @@
 		</h5>
 	</div>
 	<p class="text-sm text-slate-600">
-		Import the icon from <a
+		Import the icon from
+		<a
 			class="underline underline-offset-4 after:content-['_↗']"
 			href="https://github.com/candidosales/svelte-shopify-polaris-icons"
 			target="_blank"
